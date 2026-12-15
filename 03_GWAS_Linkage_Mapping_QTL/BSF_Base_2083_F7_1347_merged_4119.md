@@ -1,9 +1,5 @@
 # Merge and QC Log: `BSF_Base_2083_F7_1347_merged_4119`
 
-- **Start time:** 2026-12-15 12:12:04 AEST
-- **End time:** 2026-12-15 12:12:06 AEST
-- **Strand flip required during merge:** No
-
 ---
 
 ## 1. Dataset & Chromosome Summary

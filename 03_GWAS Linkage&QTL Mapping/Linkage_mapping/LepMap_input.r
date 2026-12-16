@@ -12,7 +12,6 @@
 #
 # Final dataset: 1,075 individuals (1,001 offspring + 74 parents),
 #                37 families (FAM01-FAM37), 4,582 SNPs
-# (No --geno missingness filter is applied, to keep as many SNPs as possible.)
 # ==============================================================================
 
 library(dplyr)
